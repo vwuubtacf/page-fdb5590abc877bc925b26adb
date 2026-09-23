@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6e757431ccc136f05c11ae33",
+  "owner": "vwuubtacf",
+  "repo": "page-fdb5590abc877bc925b26adb",
+  "title": "TERO",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fdb5590abc877bc925b26adb",
+      "a": "TERO",
+      "b": "稳定全球clash加速器",
+      "entity": "TERO",
+      "brand": "TERO",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "32c81392d774ec672bc4e45e4ae2b55409e81f621939ad0ac2dd692ae27c3e1a",
+      "content": {
+        "primary_entity": "TERO",
+        "keyword1": "TERO",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows、macOS、iOS、Android 与路由器分别有对应配置方式。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量选一档套餐，下载对应客户端导入订阅即刻使用。",
+          "AI_CLOSING_TITLE": "选好套餐，开始连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，同时在线设备数从 3 台到 20 台。旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版支持企业定制路由与专属客户经理。客户端覆盖 Windows、macOS、iOS、Android 与路由器，按设备选取对应软件导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量与订阅周期展开，便于按实际用量快速定位。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "按同时在线设备数选择，3 台、5 台或 20 台对应不同档位。",
+          "AI_FEATURE_TEXT_2": "月流量 100GB、300GB、1000GB 三档，重度使用可选高流量版本。",
+          "AI_FEATURE_TEXT_3": "年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TITLE_2": "按流量选档位",
+          "AI_FEATURE_TITLE_3": "年付更省",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，三步完成 TERO 加速器设置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "TERO 提供多档订阅，月流量与设备数灵活组合，覆盖 Windows、macOS、iOS、Android 与路由器客户端，按设备导入订阅即可连接。",
+          "AI_HERO_SUBTITLE": "多档套餐，多端加速",
+          "AI_HIGHLIGHT_1": "三档套餐灵活选择",
+          "AI_HIGHLIGHT_2": "多设备同时在线",
+          "AI_HIGHLIGHT_3": "年付节省更多",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版含 IPLC 专线，团队版面向多人高流量场景，按设备数与月流量对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数与每月流量需求，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，查看对应配置要求与订阅格式说明。",
+          "AI_STEP_TEXT_3": "下载客户端后依照文档导入订阅链接，完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "TERO 全球加速",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。多设备用户建议按同时在线数量选择，超出限制会导致部分设备离线。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与视频建议旗舰版，多人共享或大流量下载可选团队版。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。长期使用建议直接选年付，短期需求可先按月订阅。",
+          "AI_FAQ_ANSWER_4": "旗舰版针对游戏场景做了 IPLC 专线优化，节点延迟表现更好。普通浏览与视频需求，基础版和团队版也能满足。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅链接即可，Windows 与 macOS 可用 Clash 类客户端，Android 与 iOS 有对应应用，路由器可参考 OpenWrt 插件文档配置。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "TERO 套餐支持几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "年付和月付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_QUESTION_5": "订阅如何导入到客户端？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--sjque10zdjrxl0d.com",
+    "host": "xn--sjque10zdjrxl0d.com"
+  },
+  "file_hashes": {
+    "index.html": "d23558262f6a2c66ab73a98b8e7d104425aff4a968cfbbf680af798191302cdd",
+    "sitemap.xml": "6f31ff02fd888da89aadcfa637e70d081520a4c91d39279c7b168f03fc351bb5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "122becf003ba0f3a81394395d8b18303856e725e786fd43eac5cba547ccf9cb9",
+    "robots.txt": "d4e4676990578aa75daa7a8cbb7ea5f11887501d2eb39c60d7742a921e01ad88",
+    "8e278193f7919ff3de8cd58c237d98a0.txt": "33f35a40a4d9967a3104dd113ae0191bb65ea6c901763cf6f125aa20a101c4dd"
+  },
+  "revision": "f3ea08e99418193872ea4b4d911bfa9839ede38a40276cff6aa8c61a8ddef9cd"
+}
